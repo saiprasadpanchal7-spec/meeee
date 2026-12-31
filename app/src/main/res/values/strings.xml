@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Money Manager</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_daily">Daily</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_udhar">Udhar</string>
+    <string name="nav_history">History</string>
+    <string name="cd_toggle_theme">Toggle light or dark theme</string>
+    <string name="cd_settings">Open settings, backup and export</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_transaction">Add transaction</string>
+    <string name="cd_add_udhar">Add Udhar account</string>
+    <string name="cd_previous_period">Previous period</string>
+    <string name="cd_next_period">Next period</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_edit_entry">Edit entry</string>
+    <string name="cd_delete_entry">Delete entry</string>
+    <string name="cd_pick_date">Pick date</string>
+</resources>

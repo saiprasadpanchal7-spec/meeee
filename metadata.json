@@ -1,0 +1,6 @@
+{
+  "name": "My Money Manager",
+  "description": "Personal money management app for tracking income, expenses, daily accounts, monthly reports, and Udhar collections in Indian Rupees.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
